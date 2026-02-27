@@ -1,0 +1,145 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lavender;
+}
+.welcome{
+    background-color: rgb(255, 0, 85);
+    padding: 20px 0;
+    color: white;
+}
+
+.welcome-page {
+    display: flex;
+    animation: scrollText 20s linear infinite;
+}
+
+.welcome-text {
+    font-size: 32px;
+    font-weight: 800;
+    color: pink;
+    margin: 0 50px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.intro {
+font-size: 20px;
+font-weight: 900;
+color: black;
+margin: 0 20px;
+text-transform: capitalize;
+letter-spacing: 2px;
+}
+
+@keyframes scrollText {
+    0% {
+        transform: translateY(scale 0.2s);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.nav-box{
+    background: rgba(red, green, rgb(216, 216, 233), alpha);
+    backdrop-filter: blur;
+    padding: 10px 0;
+    z-index: 1000;
+    position: sticky;
+    animation: slideDown 0.5s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%); 
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.nav-container {
+    max-width: 1400px;
+    background-color: rgb(238, 9, 93);
+    display: flex;
+    padding: 0 40px;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+}
+
+.logo {
+    font-size: 50px;
+    font-style: normal;
+    display: inline-block;
+    animation-name: LSB;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+    animation-duration: 5s;
+    color: plum;
+    cursor: pointer;
+}
+
+@keyframes LSB {
+    0%{
+        transform: scale(0.1);
+    }
+
+    100% {
+        transform: scale(0.9);
+    }
+}
+
+
+.div-cont {
+    display: flex;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    
+    gap: 20px;
+    align-items: end;
+}
+.nav-bar {
+    text-decoration: none;
+    color: rgb(10, 11, 12);
+    font-size: 20px;
+    font-weight: 500;
+    position: relative;
+    text-transform: capitalize;
+} 
+
+.postcode-section {
+background-color: bisque;
+border-radius: 20px;
+padding: 0px;
+}
+
+.search-button {
+    padding: 0px 10px;
+    border-radius: 10px;
+    color: blueviolet;
+    transform-box: border-box;
+
+}
+
+.headings {
+    font-display: auto;
+    font-weight: 800;
+    color: brown;
+}
+
+.page-intro {
+    text-decoration-color: blue;
+    font-size: medium;
+    text-align: center;
+    min-height: 100vh;
+
+}

@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.net h1{
+    color: #ff0000;
+    font-size: 30px;
+    font-weight: bolder;
+    padding: 30px;
+    margin-top: -20px;
+}
+
+section{
+    background-image: url(/IMAGE/dataset-card.jpg);
+    height: 900px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-blend-mode: darken;
+    background-size: cover;
+    
+}
+
+.but{
+    background-color: red;
+    padding: 5px 14px ;
+    border-radius: 5px ;
+    color: white;
+    font-size: medium;
+    border: none;
+    font-weight: 200;
+    text-align: end;
+    justify-items: end;
+}
+nav{
+    justify-content: end;
+    text-align: end;
+    margin-right: 200px;
+    margin-bottom: 40px;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 70px;
+    font-weight: bold;
+    margin-top: 50px;
+    font-style: initial;
+}
+
+h3{
+    color: white;
+    text-align: center;
+    font-weight: 50px;
+    font-size: 20px;
+    margin-top: 1px;
+}
+
+h5{
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+
+input{
+    padding: 21px 120px;
+    background-color: transparent;
+    border-radius: 5px;
+    color: black;
+    
+}
+.puff{
+    text-align: center;
+}
+
+.you{
+    padding: 17px 40px;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: larger;
+}
+.email{
+    font-weight: 30px;
+} 

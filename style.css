@@ -1,0 +1,32 @@
+input{
+    background-color: aqua;
+    padding: 20px;
+    box-shadow: 20px 5px 10px green;
+
+
+}
+
+
+@media (max-width:768px) {
+    input{
+        display: none;
+    }
+}
+
+button {
+    background-color: purple;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+     
+}
+
+
+container{
+
+}
+
+.cloud {
+    
+}
